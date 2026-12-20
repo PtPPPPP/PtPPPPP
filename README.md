@@ -19,9 +19,9 @@
 
 ## 精选项目
 
-### [OCT 三维重建](https://github.com/PtPPPPP/oct-unet-3d-reconstruction)　·　计算机视觉
+### [zfc-prism](https://github.com/PtPPPPP/zfc-prism)　·　尼康 Z fc 固件扩展
 
-用 U-Net 逐帧分割 OCT 图像中的管腔，再把轮廓还原成三维网格，生成可离线查看的交互式网页。仓库里有[重建效果图](https://github.com/PtPPPPP/oct-unet-3d-reconstruction#showcase)和[合成标注样例](https://github.com/PtPPPPP/oct-unet-3d-reconstruction#synthetic-demo)。
+用 3D LUT 给尼康 Z fc 的直出照片调色。实验版在 JPEG 编码前完成处理。[双拍实测](https://github.com/PtPPPPP/zfc-prism/blob/main/docs/PHASE4-M8-V1-ROUND2.md)中，第一张 M 尺寸照片呈现青橙色调，第二张保留原色，方便对比。
 
 ### [AIoT 智慧温室](https://github.com/PtPPPPP/AIoT-)　·　监测与控制
 
