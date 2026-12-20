@@ -1,6 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 240" width="1000" height="240" role="img" aria-labelledby="title desc">
   <title id="title">PtPPPPP · Automation, Vision, Control</title>
   <desc id="desc">A pixel art rocket approaches a landing pad in a moonlit mountain valley.</desc>
+  <style>
+    @keyframes hover {
+      0%, 100% { transform: translateY(-4px) }
+      50% { transform: translateY(3px) }
+    }
+    @keyframes burn {
+      0%, 100% { transform: scaleY(.78) }
+      40% { transform: scaleY(1.08) }
+      75% { transform: scaleY(.9) }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: .3 }
+      50% { opacity: 1 }
+    }
+    @keyframes flyby {
+      0%, 72% { opacity: 0; transform: translate(68px, -32px) }
+      76% { opacity: 1 }
+      85%, 100% { opacity: 0; transform: translate(-84px, 44px) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      #rocket { animation: hover 4s ease-in-out infinite }
+      #plume { transform-origin: 0 35px; animation: burn .48s steps(4) infinite }
+      #skyline use { animation: twinkle 2.6s ease-in-out infinite }
+      #skyline use:nth-child(even) { animation-delay: -1.3s }
+      #beacons { animation: twinkle 1.6s ease-in-out infinite }
+      #meteor { animation: flyby 8s linear infinite }
+    }
+  </style>
   <defs>
     <linearGradient id="sky" x2="0" y2="1">
       <stop stop-color="#09162f"/>
@@ -24,7 +52,11 @@
   </defs>
   <path fill="url(#sky)" d="M0 0H1000V240H0Z"/>
   <circle cx="629" cy="77" r="136" fill="url(#halo)"/>
-  <g fill="#c6fff3">
+  <g id="skyline" fill="#c6fff3">
+    <g id="meteor" opacity="0">
+      <path d="M898 42l50-25-45 26Z" opacity=".6"/>
+      <path d="M897 40h5v5h-5z"/>
+    </g>
     <path d="M32 40h2v2h-2zM115 24h3v3h-3zM223 40h2v2h-2zM304 21h2v2h-2zM416 37h2v2h-2zM485 19h3v3h-3zM521 89h2v2h-2zM554 59h3v3h-3zM587 110h2v2h-2zM681 25h2v2h-2zM718 71h3v3h-3zM758 18h2v2h-2zM843 49h2v2h-2zM880 26h3v3h-3zM963 60h2v2h-2zM916 103h2v2h-2zM32 132h2v2h-2zM694 124h2v2h-2z"/>
     <use xlink:href="#star" x="175" y="27"/>
     <use xlink:href="#star" x="544" y="135"/>
@@ -58,16 +90,20 @@
   </g>
   <!-- Booster and exhaust -->
   <g transform="translate(790 36) scale(3)">
-    <path fill="#ffd273" d="M-3 35H3V41H2V45H1V49H-1V46H-2V42H-3Z"/>
-    <path fill="#fffadd" d="M-2 35H2V39H1V43H-1V40H-2Z"/>
-    <path fill="#091a32" d="M-4 36V33H-6V31H-7V33H-9V36H-11V31H-9V29H-7V27H-6V9H-5V6H-4V4H-2V1H-1V0H1V1H2V4H4V6H5V9H6V27H7V29H9V31H11V36H9V33H7V31H6V33H4V36Z"/>
-    <path fill="#eafffa" d="M-5 10H5V29H-5Z"/>
-    <path fill="#8cb7c9" d="M2 10H5V29H2Z"/>
-    <path fill="#66f3ce" d="M-5 9H-4V7H-3V5H-1V2H1V5H3V7H4V9H5V11H-5ZM-5 29H5V32H-5Z"/>
-    <path fill="#143051" d="M-3 14H-2V13H2V14H3V18H2V19H-2V18H-3ZM-5 25H5V27H-5Z"/>
-    <path fill="#65d6ef" d="M-2 15H-1V14H1V15H2V17H1V18H-1V17H-2Z"/>
-    <path fill="#fff" d="M-1 15H0V16H-1Z"/>
-    <path fill="#ffb966" d="M-8 44h1v3h-1zM5 48h1v3H5zM-4 51h1v2h-1zM0 53h1v2H0Z"/>
+    <g id="rocket">
+      <g id="plume">
+        <path fill="#ffd273" d="M-3 35H3V41H2V45H1V49H-1V46H-2V42H-3Z"/>
+        <path fill="#fffadd" d="M-2 35H2V39H1V43H-1V40H-2Z"/>
+      </g>
+      <path fill="#091a32" d="M-4 36V33H-6V31H-7V33H-9V36H-11V31H-9V29H-7V27H-6V9H-5V6H-4V4H-2V1H-1V0H1V1H2V4H4V6H5V9H6V27H7V29H9V31H11V36H9V33H7V31H6V33H4V36Z"/>
+      <path fill="#eafffa" d="M-5 10H5V29H-5Z"/>
+      <path fill="#8cb7c9" d="M2 10H5V29H2Z"/>
+      <path fill="#66f3ce" d="M-5 9H-4V7H-3V5H-1V2H1V5H3V7H4V9H5V11H-5ZM-5 29H5V32H-5Z"/>
+      <path fill="#143051" d="M-3 14H-2V13H2V14H3V18H2V19H-2V18H-3ZM-5 25H5V27H-5Z"/>
+      <path fill="#65d6ef" d="M-2 15H-1V14H1V15H2V17H1V18H-1V17H-2Z"/>
+      <path fill="#fff" d="M-1 15H0V16H-1Z"/>
+      <path fill="#ffb966" d="M-8 44h1v3h-1zM5 48h1v3H5zM-4 51h1v2h-1zM0 53h1v2H0Z"/>
+    </g>
   </g>
   <g fill="#081a31">
     <use xlink:href="#grove" transform="translate(0 166) scale(1.7)"/>
@@ -80,6 +116,7 @@
     <path d="M0 210h86v10h77v6h97v6h212v-5h74v-6h80v5h74v-9h180v-7h35v-12h85v42H0Z"/>
     <path d="M712 200h4v18h-4zM864 200h4v18h-4z"/>
   </g>
-  <path fill="#69f9d1" d="M710 198h8v6h-8zM862 198h8v6h-8zM700 214h30v4h-30zM850 214h30v4h-30z"/>
+  <path id="beacons" fill="#69f9d1" d="M710 198h8v6h-8zM862 198h8v6h-8z"/>
+  <path fill="#69f9d1" d="M700 214h30v4h-30zM850 214h30v4h-30z"/>
   <path fill="#ffda88" d="M744 214h92v4h-92z"/>
 </svg>

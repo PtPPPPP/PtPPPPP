@@ -1,5 +1,12 @@
 [![PtPPPPP · Automation / Vision / Control · 进入 SNN 火箭回收挑战](assets/landing.svg)](https://snnai.cn/play/rocket)
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=219EBC&center=true&vCenter=true&width=550&lines=Automation+Engineering+Student;AI+%E2%80%A2+Robotics+%E2%80%A2+Computer+Vision;Embodied+Intelligence+%7C+AIoT;Building+systems+that+see%2C+think+%26+act" alt="Automation Engineering Student · AI, Robotics and Computer Vision" />
+  <br />
+  <a href="https://github.com/PtPPPPP?tab=followers"><img src="https://img.shields.io/github/followers/PtPPPPP?label=Followers&style=flat-square&color=38BDF8" alt="GitHub 关注者" /></a>
+  <img src="https://komarev.com/ghpvc/?username=PtPPPPP&label=Profile+Views&style=flat-square&color=64748B" alt="主页访问量" />
+</p>
+
 你好，我是 **PtPPPPP**，一名自动化专业的本科生。我喜欢把控制理论做成能亲手玩的实验，也在做计算机视觉和智慧农业项目。
 
 [联系我](mailto:2023010740@bistu.edu.cn) · [个人博客与作品集源码](https://github.com/PtPPPPP/PtP) · [全部仓库](https://github.com/PtPPPPP?tab=repositories)
@@ -29,3 +36,16 @@
 - **视觉与建模**　Python · PyTorch · OpenCV · MATLAB
 - **嵌入式与控制**　C / C++ · STM32 · FreeRTOS · ROS
 - **应用开发**　TypeScript · React · Next.js · SQLite
+
+## GitHub 动态
+
+<p align="center">
+  <img width="55%" src="https://github-readme-stats.vercel.app/api?username=PtPPPPP&show_icons=true&theme=tokyonight&hide_border=true&custom_title=GitHub%20Stats" alt="GitHub 统计" />
+  <img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PtPPPPP&layout=compact&theme=tokyonight&hide_border=true" alt="常用编程语言" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=PtPPPPP&theme=tokyonight&hide_border=true" alt="连续贡献天数" />
+</p>
+<p align="center">
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PtPPPPP&theme=tokyonight" alt="过去一年的 GitHub 贡献趋势" />
+</p>
