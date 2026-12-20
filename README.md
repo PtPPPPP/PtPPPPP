@@ -1,4 +1,4 @@
-[![PtPPPPP · Automation / Vision / Control · 进入 SNN 火箭回收挑战](assets/landing.svg)](https://snnai.cn/play/rocket)
+[![PtPPPPP · Automation / Vision / Control · 进入 SNN 火箭回收挑战](assets/rocket.svg)](https://snnai.cn/play/rocket)
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=219EBC&center=true&vCenter=true&width=550&lines=Automation+Engineering+Student;AI+%E2%80%A2+Robotics+%E2%80%A2+Computer+Vision;Embodied+Intelligence+%7C+AIoT;Building+systems+that+see%2C+think+%26+act" alt="Automation Engineering Student · AI, Robotics and Computer Vision" />
